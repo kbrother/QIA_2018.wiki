@@ -3,3 +3,9 @@
 
 openCV tutorial - capture image from video, resize image
 : https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html
+
+
+Convolutional Neural Networks for Facial Expression Recognition
+Shima Alizadeh, Azar Fazel
+(Submitted on 22 Apr 2017)
+https://arxiv.org/pdf/1704.06756.pdf
