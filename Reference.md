@@ -13,3 +13,7 @@ https://arxiv.org/pdf/1704.06756.pdf
 
 Facial Emotion Recognition in Real Time
 http://cs231n.stanford.edu/reports/2016/pdfs/022_Report.pdf
+
+
+CS231 Lecture (for learning param update methods, CNN architectures, and RNN)
+http://cs231n.stanford.edu/index.html
