@@ -17,8 +17,10 @@
 ## 8/19 Sun
 
 ## 8/20 Mon
-1. lstm_test.py: linear regression/logistic regression/CNN training, testing, accuracy computing
-2. lstm_load_test.py, lstm_test.py: model loading, model storing, tensor board
+1. png_to_numpy.py, imageio_read_mp4.py, read_mp4.py: performance improving
+2. lstm_test.py: linear regression/logistic regression/CNN training, testing, accuracy computing
+3. lstm_load_test.py, lstm_test.py: model loading, model storing, tensor board
 ## 8/21 Tue
-1. lstm_test.py, lstm_plot_test.py: CNN reconstructing(28*28 to 48*48), baseline Alexnet training, testing, refactoring(tflearn optimizer, regularization, weigth initialization, bias term, bias initialization, uniform scaling initialization, trucated normal initialization).
+1. png_to_numpy.py
+1. lstm_test.py, lstm_plot_test.py: CNN reconstructing(28x28 to 48x48), baseline Alexnet training, testing, refactoring(tflearn optimizer, regularization, weigth initialization, bias term, bias initialization, uniform scaling initialization, trucated normal initialization).
 2. lstm_plot_test.py: emotion matrix plotting, tensor board,
