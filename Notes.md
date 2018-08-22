@@ -13,13 +13,19 @@
 ***
 # What I've done
 ## 8/18 Sat
+1. connect to jupyter notebook remotely
+2. MNIST toy code(linear, logistic, CNN) training, testing
+3. utilize GPU
 
 ## 8/19 Sun
+1. kaggle (data downloading) tutorial
+2. Constructing a neural net architecture with data downloaded from the kaggle
 
 ## 8/20 Mon
 1. png_to_numpy.py, imageio_read_mp4.py, read_mp4.py: performance improving
 2. lstm_test.py: linear regression/logistic regression/CNN training, testing, accuracy computing
 3. lstm_load_test.py, lstm_test.py: model loading, model storing, tensor board
+
 ## 8/21 Tue
 1. png_to_numpy.py
 1. lstm_test.py, lstm_plot_test.py: CNN reconstructing(28x28 to 48x48), baseline Alexnet training, testing, refactoring(tflearn optimizer, regularization, weigth initialization, bias term, bias initialization, uniform scaling initialization, trucated normal initialization).
