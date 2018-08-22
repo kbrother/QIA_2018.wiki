@@ -7,9 +7,7 @@
 * 2-1. 1 에서 학습시킨(pre-trained) 넷을 이용해서 RNN을 구성하고 Video에 적용시켜 볼까 ( Y = p(WX+W'Y+b) ). W' 만 랜덤 초기화 시키고
 ***
 # TODO
-1. png_to_numpy.py N-frame#-48-48 맞춰서 수정하기
-2. LSTM 우리 코드에 맞춰 수정
-3. Evaluation code 만들기 (라벨 비교해서 성능 퍼센티지 얼마나 되는지)
+1. LSTM 우리 코드에 맞춰 수정
 ***
 # What I've done
 ## 8/18 Sat
